@@ -2877,7 +2877,7 @@ The response is not rendered in browsers, so the risk of Cross-Site Scripting (X
 	
     Trivy : Image Scanning
 
-	Renovate :  Automate PRs for dependency management
+	Renovate :  Automate PRs for dependency management 	, Auto-Merge built-in
 	Dependabot : Automate PRs for dependency management from GitHub
 
 14. @JsonIgnoreProperties(ignoreUnknown = true)
