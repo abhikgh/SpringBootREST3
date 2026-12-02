@@ -2870,14 +2870,14 @@ The response is not rendered in browsers, so the risk of Cross-Site Scripting (X
 
 13. Security Tools 
 
-	Github Advanced Security (GHAS) -  Code Scanning, Secret Scanning, Dependency Scanning, Vulnerability Scanning
+	Github Advanced Security (GHAS) -  Code, Secret, Dependency, Vulnerability Scanning
 					Code Scanning - how code is written (e.g., insecure functions, logic flaws)
 				  	Secret Scanning - automatically alerts for sensitive data like passwords, tokens, API keys in code
 					Vulnerability Scanning - what is running , checks running systems, networks, applications for known weaknesses like outdated libraries, missing patches, or misconfigurations
 	
     Trivy : Image Scanning
 
-	Renovate :  Automate PRs for dependency management 	, Auto-Merge built-in
+	Renovate :  Dependency Scanning + Automated PRs (It does not scan your custom source code for bugs (SAST) or scan for leaked secrets)
 	Dependabot : Automate PRs for dependency management from GitHub
 
 14. @JsonIgnoreProperties(ignoreUnknown = true)
