@@ -665,6 +665,14 @@ public class JWTTokenUtils {
     }
 }
 
+Consumes - produces
+=====================
+ @PostMapping(value = "/decode-purchase-threshold",
+            consumes = MediaType.TEXT_PLAIN_VALUE, produces = MediaType.APPLICATION_JSON_VALUE)
+
+| Spring attribute              | Postman header | Value |
+| `consumes = TEXT_PLAIN_VALUE` | `Content-Type` | `text/plain` |
+| `produces = APPLICATION_JSON_VALUE` | `Accept` | `application/json` |
 
 API Key flow 
 -----------------------
