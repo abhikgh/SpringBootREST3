@@ -686,6 +686,8 @@ Cloud Run service :: The serverless architecture of GCP is an event-driven model
 that supports any programming language or binary capable of running in a container, while it automatically scales.
 Decouples message producers and consumers, improves scalability and flexibility.
 
+Cloud Run -> properties in local maps to workflow/yml in env
+
 ‘Serverless’ essentially means that developers don’t need to handle server management, allowing them to focus solely on building and deploying applications.
 
 The Serverless framework generally falls into two categories: Backend-as-a-Service (BaaS) and Function-as-a-service (FaaS).
