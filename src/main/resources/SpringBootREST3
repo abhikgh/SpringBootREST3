@@ -2721,6 +2721,27 @@ Controller \    processBooking (DB)             processPayment (DB)             
 
 -------------------------------------------------------------------------------------------------
 
+Spring Cloud Stream
+==========================
+spring.cloud.function.definition=discountEventHandler
+
+
+@Configuration
+public class StreamEventHandlerConfiguration {
+    /**
+     * Consumes events received/polled by spring-cloud-stream.
+     * This method can be automatically picked up by Spring Cloud but is also configured
+     * by the following property in the .properties file, 'spring.cloud.function.definition'
+     * @param importPromotionsController ImportPromotionsController
+     * @return A function to be executed for each event from the stream.
+     */
+    @Bean
+    public Consumer<String> discountEventHandler(ImportPromotionsController importPromotionsController) {
+        return importPromotionsController::consumeItemData;
+    }
+}
+
+
 Anti-Patterns in Spring Boot
 ===========================================
 
