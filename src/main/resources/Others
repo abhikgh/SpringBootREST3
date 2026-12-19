@@ -137,6 +137,12 @@ Git Merge - merge feature into main
 3. git merge salesprice-6046
 4. git push origin release
 
+git stash
+git checkout release
+git pull origin release
+git stash apply 
+git status
+
 chmod -R 777 mvnw :: ecursively sets read, write, and execute permissions for everyone 
           mvn deploy --file pom.xml --settings settings.xml
 
